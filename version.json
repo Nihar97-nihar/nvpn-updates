@@ -1,0 +1,22 @@
+{
+  "versionCode": 4,
+  "versionName": "1.3",
+  "files": {
+    "x86": {
+      "file": "NVPN-1.3-x86.apk",
+      "sha256": "2ec048fe60a7fcc57f544b3aa194625609af3c917351db82b030d1171a64e56f"
+    },
+    "armeabi-v7a": {
+      "file": "NVPN-1.3-armeabi-v7a.apk",
+      "sha256": "27b078403e08d2ff5a785258017440ba4c8bfe63b44ae45cc01110f9920aee4b"
+    },
+    "x86_64": {
+      "file": "NVPN-1.3-x86_64.apk",
+      "sha256": "fc14ff2b18ad26b6d4f3fc1fe694fbd71f8dca956d61d05eb3e275ea8247c5c6"
+    },
+    "arm64-v8a": {
+      "file": "NVPN-1.3-arm64-v8a.apk",
+      "sha256": "8c729fe6512470eade38a8a376afa0b5ec7d334e5b5cad486dc69d56af49b8d5"
+    }
+  }
+}
