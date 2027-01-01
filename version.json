@@ -1,14 +1,14 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
+  "versionCode": 7,
+  "versionName": "1.6",
   "files": {
-    "armeabi-v7a": {
-      "file": "NVPN-1.5-armeabi-v7a.apk",
-      "sha256": "28670b25fc4e87dab00f57c53ff543092909fd7fea28ea04a34779a6e5d2742c"
-    },
     "arm64-v8a": {
-      "file": "NVPN-1.5-arm64-v8a.apk",
-      "sha256": "6400d1703828982ac746f3ab8540c242834a8973bb5ea84cfaf92c99040b558c"
+      "file": "NVPN-1.6-arm64-v8a.apk",
+      "sha256": "09219bc9ef31497c6b2e2da5d1568d94ac6f274da6d5f3e5b4ac96de39211bf6"
+    },
+    "armeabi-v7a": {
+      "file": "NVPN-1.6-armeabi-v7a.apk",
+      "sha256": "6941658b2c27e92cdfeac86b551f89303399b222fc1c37dde91a870dd0256268"
     }
   }
 }
