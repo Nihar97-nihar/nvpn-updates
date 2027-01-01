@@ -1,5 +1,7 @@
-# NVPN
+# N'sVPN
 
-Download **NVPN.apk** and open it on an Android phone (Android 6 or newer).
+Free VPN and calling app for Android 6 or newer.
 
-The other files are updates that the app downloads by itself.
+**[Download N'sVPN](https://github.com/Nihar97-nihar/nvpn-updates/raw/main/NsVPN.apk)** and open the file on your phone.
+
+`NVPN.apk` is the same file under the app's old name. The other files are updates that the app downloads by itself.
